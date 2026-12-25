@@ -1,0 +1,9 @@
+# Server-side (PHP/Apache) files: they do not run on Vercel and must not be served as plain text
+api/
+.htaccess
+**/.htaccess
+README.txt
+README.md
+DESIGN.md
+.claude/
+globaloilgas-site.zip

@@ -1,0 +1,15 @@
+# settings, mail code, keys and saved requests are never served to visitors: only the three scripts below answer
+<IfModule mod_authz_core.c>
+  Require all denied
+  <FilesMatch "^(request|mail-test|quotes)\.php$">
+    Require all granted
+  </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order deny,allow
+  Deny from all
+  <FilesMatch "^(request|mail-test|quotes)\.php$">
+    Allow from all
+  </FilesMatch>
+</IfModule>
+Options -Indexes

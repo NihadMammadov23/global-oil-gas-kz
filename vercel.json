@@ -1,0 +1,155 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/about.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/products.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/starter-page.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/product-coating.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/product-video-inspection.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/service-camera-diagnostics.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/service-equipment-supply.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/service-material-processing.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/service-nkt-protection.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/service-smart-pump.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/service-technical-support.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "same-site"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; script-src 'sha256-YJiPe5caODWUeujcJJLg9OxPfHH3FAj2GjKVmPqc/zc=' 'sha256-52fG4N+2VLrTgQ6kAyEvfOfTH27NWtopiEWxpe/Ajr4=' 'sha256-zZQj+i4oM0OZ+wHgAiMC5RO/mm6Er9C1pUe1nQ65r8A=' 'sha256-703RLe2qsufI9s4ZXWYQ0l1CXoJtQcyLB7Ml1pCAl9M=' 'sha256-daEdpEyAJIa8b2VkCqSKcw8PaExcB6Qro80XNes/sHA=' 'sha256-nPUuAiOfV0TT1uvqysefvjQvod2vaPFJ4LijdRBPK/w='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self' data:; connect-src 'self' https://api.emailjs.com; manifest-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'; frame-ancestors 'self'"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/vid/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ]
+}
